@@ -1,0 +1,4 @@
+- selecting service providers
+- setting up a maintainable database
+- selecting software languages/libraries
+- setting up a UI architecture
